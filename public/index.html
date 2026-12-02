@@ -719,9 +719,8 @@ const BIER_CSS='.bier{display:block;flex:none;border-radius:50%;filter:drop-shad
 
   // Link zurück zur Spiele-Übersicht (nur wenn HUB_URL gesetzt ist)
   const HUB_DEFAULT = 'https://radlertrinker.github.io/Radlers-Bierkasten/';
-  function setHub(url) { $('hubBtn').href = (url && /^https?:\/\//.test(url)) ? url : HUB_DEFAULT; show($('hubBtn'), true); }
+  function setHub() { $('hubBtn').href = HUB_DEFAULT; show($('hubBtn'), true); } // immer die feste Adresse (Groß-/Kleinschreibung zählt)
   setHub('');
-  fetch('/config.json').then((r) => r.json()).then((c) => setHub(c.hub)).catch(() => {});
 
   // ---------------- Verbindung ----------------
   const socket = io({ reconnectionDelay: 800, reconnectionDelayMax: 4000, timeout: 20000 });

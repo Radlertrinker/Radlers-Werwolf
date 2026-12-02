@@ -63,7 +63,7 @@ data/              eigene Rollen (automatisch, nicht im Git)
 | `PORT`      | –       | Standard 3000, setzt Render automatisch |
 | `MAX_ROOMS` | –       | maximale Anzahl gleichzeitiger Räume (Standard 20) |
 | `DATA_DIR`  | –       | Ordner für eigene Rollen (Standard `./data`) |
-| `HUB_URL`   | –       | Adresse der Spiele-Übersicht. Ist sie gesetzt, erscheint oben ein 🏠-Knopf |
+| `HUB_URL`   | –       | wird nicht mehr verwendet: Der 🏠-Knopf zeigt fest auf https://radlertrinker.github.io/Radlers-Bierkasten/ |
 
 ## Starten
 
